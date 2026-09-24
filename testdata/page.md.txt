@@ -1,0 +1,22 @@
+fixtures/page.md:1:1:A11y.HeadingMultiple:2.00 top-level headings. A page has one; the rest are sections.
+fixtures/page.md:5:1:Plain.Grade:This paragraph reads at grade 39.90. The reading-level target is about grade 9; shorter sentences and plainer words bring it down.
+fixtures/page.md:7:1:A11y.AltEmpty:An image with no alt text. Describe what it shows, or, if it's decorative, write it as an HTML img with alt="".
+fixtures/page.md:9:3:A11y.AltRedundant:Alt text opens with 'Image of'. A screen reader already says it's an image; start with what it shows.
+fixtures/page.md:9:62:A11y.AltFileName:Alt text 'Screenshot 2026-09-24.png' is a file name. Describe the image.
+fixtures/page.md:9:123:A11y.AltPlaceholder:Alt text 'image' describes nothing. Say what the image shows.
+fixtures/page.md:11:1:A11y.AltMissing:An img without an alt attribute. Describe it, or mark it decorative with alt="".
+fixtures/page.md:13:1:A11y.AltLength:Alt text of 149.00 characters. Keep it under 125, and put the detail in the body or a caption.
+fixtures/page.md:15:6:A11y.HeadingSkip:This heading skips a level. Screen reader users navigate by heading level; use the next one down.
+fixtures/page.md:17:11:A11y.Sensory:'green button' points by color, shape, or position. Name the control, or add a label.
+fixtures/page.md:17:31:A11y.Sensory:'top-right corner' points by color, shape, or position. Name the control, or add a label.
+fixtures/page.md:17:55:A11y.LinkGeneric:'click here' says nothing about where the link goes. Name the page or the action.
+fixtures/page.md:17:118:A11y.LinkURL:A URL as link text. A screen reader spells it out; name the page instead.
+fixtures/page.md:19:1:A11y.Shouting:'READ THIS BEFORE INSTALLING' is in all caps. Use emphasis markup, which a screen reader can announce.
+fixtures/page.md:19:1:Plain.Grade:This paragraph reads at grade 19.30. The reading-level target is about grade 9; shorter sentences and plainer words bring it down.
+fixtures/page.md:19:1:Plain.Sentence:43 words in one sentence. Split it.
+fixtures/page.md:21:1:Inclusive.Gendered:Consider 'hi everyone' instead of 'Hi guys'.
+fixtures/page.md:21:16:Inclusive.Ableist:Consider 'check' instead of 'sanity check'.
+fixtures/page.md:21:36:Inclusive.Loaded:Consider 'allowlist' instead of 'whitelist'.
+fixtures/page.md:21:57:Inclusive.Gendered:Consider 'chair' instead of 'chairman'.
+fixtures/page.md:21:91:Inclusive.Ableist:Consider 'surprising' instead of 'crazy'.
+fixtures/page.md:24:9:A11y.TableHeader:A table without a header row. A screen reader announces the header with each cell; give the first row th cells.

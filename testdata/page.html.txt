@@ -1,0 +1,5 @@
+fixtures/page.html:4:5:A11y.HeadingSkip:This heading skips a level. Screen reader users navigate by heading level; use the next one down.
+fixtures/page.html:4:5:A11y.TableHeader:A table without a header row. A screen reader announces the header with each cell; give the first row th cells.
+fixtures/page.html:5:4:A11y.AltMissing:An img without an alt attribute. Describe it, or mark it decorative with alt="".
+fixtures/page.html:11:8:A11y.LinkURL:A URL as link text. A screen reader spells it out; name the page instead.
+fixtures/page.html:11:109:A11y.LinkGeneric:'click here' says nothing about where the link goes. Name the page or the action.
