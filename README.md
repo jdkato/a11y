@@ -19,7 +19,7 @@ Requires Vale 3.23.0 or later.
 
 ```ini
 StylesPath = styles
-Packages = https://github.com/jdkato/a11y/releases/latest/download/A11y.zip
+Packages = A11y
 
 [*.{md,html}]
 BasedOnStyles = A11y, Inclusive, Plain
@@ -28,6 +28,10 @@ BasedOnStyles = A11y, Inclusive, Plain
 ```console
 $ vale sync
 ```
+
+`A11y` is in the [package library](https://vale.sh/explorer), so the name is
+enough. To pin a version, give its release URL instead:
+`https://github.com/jdkato/a11y/releases/download/<version>/A11y.zip`.
 
 `A11y` is the core style and is always on. `Inclusive` and `Plain` are
 opinions you can take or leave.
