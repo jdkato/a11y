@@ -4,6 +4,7 @@ extends: substitution
 message: "Consider '%s' instead of '%s'."
 level: suggestion
 ignorecase: true
+capitalize: true
 action:
   name: replace
 swap:
@@ -18,7 +19,8 @@ swap:
   handicapped: disabled
   wheelchair[- ]bound: uses a wheelchair
   confined to a wheelchair: uses a wheelchair
-  suffers? from: has
+  suffer from: have
+  suffers from: has
   suffering from: with
   the disabled: disabled people
   differently[- ]abled: disabled
@@ -26,6 +28,12 @@ swap:
   normal (?:people|users): people without disabilities
 
 tests:
+  - name: agrees with the subject
+    input: |
+      They suffer from it, and she suffers from it.
+    want: |
+      1:6:Inclusive.Ableist:Consider 'have' instead of 'suffer from'.
+      1:30:Inclusive.Ableist:Consider 'has' instead of 'suffers from'.
   - name: fires
     input: |
       Run a sanity check; the results are crazy, and the request falls on deaf ears.

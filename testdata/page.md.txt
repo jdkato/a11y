@@ -14,7 +14,7 @@ fixtures/page.md:17:118:A11y.LinkURL:A URL as link text. A screen reader spells 
 fixtures/page.md:19:1:A11y.Shouting:'READ THIS BEFORE INSTALLING' is in all caps. Use emphasis markup, which a screen reader can announce.
 fixtures/page.md:19:1:Plain.Grade:This paragraph reads at grade 19.30. The reading-level target is about grade 9; shorter sentences and plainer words bring it down.
 fixtures/page.md:19:1:Plain.Sentence:43 words in one sentence. Split it.
-fixtures/page.md:21:1:Inclusive.Gendered:Consider 'hi everyone' instead of 'Hi guys'.
+fixtures/page.md:21:1:Inclusive.Gendered:Consider 'Hi everyone' instead of 'Hi guys'.
 fixtures/page.md:21:16:Inclusive.Ableist:Consider 'check' instead of 'sanity check'.
 fixtures/page.md:21:36:Inclusive.Loaded:Consider 'allowlist' instead of 'whitelist'.
 fixtures/page.md:21:57:Inclusive.Gendered:Consider 'chair' instead of 'chairman'.

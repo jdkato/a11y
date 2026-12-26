@@ -4,11 +4,18 @@ extends: substitution
 message: "Consider '%s' instead of '%s'."
 level: suggestion
 ignorecase: true
+capitalize: true
 action:
   name: replace
 swap:
-  whitelist(?:ed|ing)?: allowlist
-  blacklist(?:ed|ing)?: blocklist
+  whitelist: allowlist
+  whitelists: allowlists
+  whitelisted: allowlisted
+  whitelisting: allowlisting
+  blacklist: blocklist
+  blacklists: blocklists
+  blacklisted: blocklisted
+  blacklisting: blocklisting
   master/slave: primary/replica
   slave: replica
   grandfathered: exempted
@@ -17,6 +24,11 @@ swap:
   native (?:feature|support): built-in
 
 tests:
+  - name: keeps the tense
+    input: |
+      We whitelisted the domain.
+    want: |
+      1:4:Inclusive.Loaded:Consider 'allowlisted' instead of 'whitelisted'.
   - name: fires
     input: |
       Add the domain to the whitelist; the slave copies it from the master/slave pair.
